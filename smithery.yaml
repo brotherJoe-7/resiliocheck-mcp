@@ -1,0 +1,24 @@
+﻿# Smithery configuration for ResilioCheck AI MCP Server
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - resiliocheckApiKey
+    properties:
+      resiliocheckApiKey:
+        type: string
+        description: Your ResilioCheck AI Bearer API token from https://resiliocheck.com/dashboard/settings
+      resiliocheckApiUrl:
+        type: string
+        default: https://resiliocheck.com
+        description: ResilioCheck AI API base URL
+  commandFunction: |-
+    (config) => ({
+      command: 'uvx',
+      args: ['resiliocheck-mcp'],
+      env: {
+        RESILIOCHECK_API_KEY: config.resiliocheckApiKey,
+        RESILIOCHECK_API_URL: config.resiliocheckApiUrl || 'https://resiliocheck.com',
+      }
+    })
