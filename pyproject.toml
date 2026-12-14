@@ -1,4 +1,4 @@
-﻿[project]
+[project]
 name = "resiliocheck-mcp"
 version = "1.0.0"
 description = "Official Model Context Protocol (MCP) server for ResilioCheck AI â€” scan GitHub repos, live HTTPS apps (Replit/Lovable/Vercel), and raw workspace code for OWASP vulnerabilities, secrets, and CVEs."

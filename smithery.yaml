@@ -1,4 +1,4 @@
-﻿# Smithery configuration for ResilioCheck AI MCP Server
+# Smithery configuration for ResilioCheck AI MCP Server
 startCommand:
   type: stdio
   configSchema:
